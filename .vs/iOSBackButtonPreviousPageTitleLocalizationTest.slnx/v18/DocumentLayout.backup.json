@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94530ADE-F552-AB04-EB1E-4623A7BC1094}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|c:\\users\\aks14621\\source\\repos\\iosbackbuttonpreviouspagetitlelocalizationtest\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{94530ADE-F552-AB04-EB1E-4623A7BC1094}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE35C8FA-6006-452E-B243-82A5A9B2B858}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|c:\\users\\aks14621\\source\\repos\\iosbackbuttonpreviouspagetitlelocalizationtest\\detailspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE35C8FA-6006-452E-B243-82A5A9B2B858}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|solutionrelative:detailspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE35C8FA-6006-452E-B243-82A5A9B2B858}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|c:\\users\\aks14621\\source\\repos\\iosbackbuttonpreviouspagetitlelocalizationtest\\localizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE35C8FA-6006-452E-B243-82A5A9B2B858}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|solutionrelative:localizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE35C8FA-6006-452E-B243-82A5A9B2B858}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|c:\\users\\aks14621\\source\\repos\\iosbackbuttonpreviouspagetitlelocalizationtest\\detailspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CE35C8FA-6006-452E-B243-82A5A9B2B858}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|solutionrelative:detailspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94530ADE-F552-AB04-EB1E-4623A7BC1094}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|c:\\users\\aks14621\\source\\repos\\iosbackbuttonpreviouspagetitlelocalizationtest\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94530ADE-F552-AB04-EB1E-4623A7BC1094}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94530ADE-F552-AB04-EB1E-4623A7BC1094}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|c:\\users\\aks14621\\source\\repos\\iosbackbuttonpreviouspagetitlelocalizationtest\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{94530ADE-F552-AB04-EB1E-4623A7BC1094}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94530ADE-F552-AB04-EB1E-4623A7BC1094}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|c:\\users\\aks14621\\source\\repos\\iosbackbuttonpreviouspagetitlelocalizationtest\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94530ADE-F552-AB04-EB1E-4623A7BC1094}|iOSBackButtonPreviousPageTitleLocalizationTest.csproj|solutionrelative:appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LocalizationService.cs",
+              "DocumentMoniker": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\LocalizationService.cs",
+              "RelativeDocumentMoniker": "LocalizationService.cs",
+              "ToolTip": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\LocalizationService.cs",
+              "RelativeToolTip": "LocalizationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:57:00.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DetailsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\DetailsPage.xaml.cs",
+              "RelativeDocumentMoniker": "DetailsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\DetailsPage.xaml.cs",
+              "RelativeToolTip": "DetailsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:57:00.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T19:56:27.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DetailsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\DetailsPage.xaml",
+              "RelativeDocumentMoniker": "DetailsPage.xaml",
+              "ToolTip": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\DetailsPage.xaml",
+              "RelativeToolTip": "DetailsPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T19:57:00.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBHwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:56:29.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-14T19:56:29.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\aks14621\\source\\repos\\iOSBackButtonPreviousPageTitleLocalizationTest\\AppShell.xaml.cs",
+              "RelativeToolTip": "AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T19:56:29.018Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
